@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@clerk/clerk-react": "^5.35.3",
-    "@langchain/core": "^0.3.64",
+    "@langchain/core": "^0.3.80",
     "@langchain/langgraph": "^0.3.9",
     "@langchain/openai": "^0.6.1",
     "@radix-ui/react-avatar": "^1.1.10",
